@@ -18,7 +18,7 @@
 	- [Demo Bolzano](#demo-bolzano)
 		- [Demo Bolzano in Geopaparazzi](#demo-bolzano-in-geopaparazzi)
 	- [Demo Vienna](#demo-vienna)
-		- [Demo Bolzano in Geopaparazzi](#demo-bolzano-in-geopaparazzi)
+		- [Demo Vienna in Geopaparazzi](#demo-vienna-in-geopaparazzi)
 
 <!-- /TOC -->
 # Installation
@@ -367,7 +367,7 @@ things that **no form** has been defined, but a **project has been** added.
 
 Let's have a look what that means inside Geopaparazzi.
 
-### Demo Bolzano in Geopaparazzi
+### Demo Vienna in Geopaparazzi
 
 Since the demo vienna profile had defined a fix project, Geopaparazzi
 needs to tell that the user once it opens. It does so by placing
