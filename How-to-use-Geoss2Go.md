@@ -7,12 +7,16 @@
 	- [Adding data to the profile](#adding-data-to-the-profile)
 		- [Profile info](#profile-info)
 		- [Basemaps](#basemaps)
+			- [Importing Basemaps from WMS](#importing-basemaps-from-wms)
 		- [Spatialite Databases](#spatialite-databases)
 		- [Forms](#forms)
 		- [Project](#project)
+- [Import and Export profiles](#import-and-export-profiles)
+	- [Export](#export)
+	- [Import](#import)
+- [Try it out with a demo project](#try-it-out-with-a-demo-project)
 
 <!-- /TOC -->
-
 # Installation
 
 **Geoss2Go** can be simply installed [from google play](https://play.google.com/store/apps/details?id=com.hydrologis.geoss2go).
@@ -123,6 +127,29 @@ browse the device's filesystem and select the resources to add.
 
 ![Basemaps](images/09_basemaps.png)
 
+#### Importing Basemaps from WMS
+
+It is possible to import mapurl definitions directly from WMS
+GetCapabilities url.
+
+To do so:
+
+* first copy the WMS url to the device clipboard  
+* push the **ADD WMS** button on the right side of the action
+* a dialog will open. Paste the url into the text field
+
+  ![Add WMS](images/13_wms1.png)
+* push the refresh button at the left of the text field to
+  retrieve the available layers
+
+  ![Select WMS Layer](images/14_wms2.png)
+* select the desired layer and push ok. The mapurl file
+  will be created and added directly to the list of basemaps
+
+  ![Added WMS Layer](images/15_wms3.png)
+
+For the above example the [WMS of the Province of Bolzano](http://sdi.provincia.bz.it/geoserver/inspire/wms?service=wms&version=1.1.1&request=GetCapabilities) has been used as example.
+
 ### Spatialite Databases
 
 The **Spatialite Databases** tab gives the possibility to add vector
@@ -153,3 +180,71 @@ in this tab. In that case, as we will see later, from within geopaparazzi
 it will no longer be possible to open an existing project or create a new one.
 
 ![Project](images/12_project.png)
+
+# Import and Export profiles
+
+It is possible to import and export profile definitions. In the main view
+from the context menu in the actionbar, the two entries related to import
+and export have to be used.
+
+## Export
+
+When pushing the **Export Profiles** menu entry, the profiles definitions
+are exported into a fixed file in the path:
+
+```
+/SDCARD_PATH/geoss2go/profiles_config.json
+```
+
+## Import
+
+When pushing the **Import Profiles** menu entry, the profiles definitions
+are imported from the fixed file in the path:
+
+```
+/SDCARD_PATH/geoss2go/profiles_config.json
+```
+
+The imported profiles are added to the profiles already present in the app.
+
+In order to support sharing of data and profile configurations, the path
+of the data contained in the imported files are adapted to the sdcard path
+of the current device. This way relative paths in the sdcard are maintained
+and datasets can be loaded.
+
+We will see this in the demo set showcase. In that case you download and
+import data that someone else prepared, but they will work in your
+device, even if the paths of the data refer to a different sdcard path.
+
+# Try it out with a demo project
+
+To give you a better understanding about the possibilities of geoss2go,
+we prepared a demo profiles set for you.
+
+Before starting with this make sure you have both [geopaparazzi](https://play.google.com/store/apps/details?id=eu.hydrologis.geopaparazzi) and [geoss2go](https://play.google.com/store/apps/details?id=com.hydrologis.geoss2go).
+
+To go on it is mandatory that you run each app at least once.
+
+Then download the [profiles_config.json](demo_dataset/profiles_config.json) file and save it inside the
+```/SDCARD_PATH/geoss2go``` folder.
+
+Download the [demo dataset zip](demo_dataset/dataset.zip) and extract it on your device's sdcard.
+
+Once these steps were completed, inside the sdcard you should find, beyond
+others, the following structure:
+
+```
+sdcard
+   |
+   |-- geoss2go
+   |        `-- profiles_config.json
+   |-- geoss2go_demo
+   |        |-- vienna
+   |        `-- bolzano
+```
+
+If the above structure has been succesfully created on your device, you are
+ready to import the demo profiles configuration.
+
+Launch geoss2go and from the main view context menu select the **Import
+Profiles** entry.
