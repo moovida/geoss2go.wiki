@@ -228,7 +228,7 @@ To go on it is mandatory that you run each app at least once.
 Then download the [profiles_config.json](demo_dataset/profiles_config.json) file and save it inside the
 ```/SDCARD_PATH/geoss2go``` folder.
 
-Download the [demo dataset zip](demo_dataset/dataset.zip) and extract it on your device's sdcard.
+Download the [demo dataset zip](demo_dataset/geoss2go_demo.zip) and extract it on your device's sdcard.
 
 Once these steps were completed, inside the sdcard you should find, beyond
 others, the following structure:
