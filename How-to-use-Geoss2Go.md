@@ -1,3 +1,18 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Installation](#installation)
+- [Create a new profile](#create-a-new-profile)
+	- [Delete a Profile](#delete-a-profile)
+	- [Styling the Profile](#styling-the-profile)
+	- [Adding data to the profile](#adding-data-to-the-profile)
+		- [Profile info](#profile-info)
+		- [Basemaps](#basemaps)
+		- [Spatialite Databases](#spatialite-databases)
+		- [Forms](#forms)
+		- [Project](#project)
+
+<!-- /TOC -->
+
 # Installation
 
 **Geoss2Go** can be simply installed [from google play](https://play.google.com/store/apps/details?id=com.hydrologis.geoss2go).
