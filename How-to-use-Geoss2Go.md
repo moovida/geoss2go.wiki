@@ -15,6 +15,10 @@
 	- [Export](#export)
 	- [Import](#import)
 - [Try it out with a demo project](#try-it-out-with-a-demo-project)
+	- [Demo Bolzano](#demo-bolzano)
+		- [Demo Bolzano in Geopaparazzi](#demo-bolzano-in-geopaparazzi)
+	- [Demo Vienna](#demo-vienna)
+		- [Demo Bolzano in Geopaparazzi](#demo-bolzano-in-geopaparazzi)
 
 <!-- /TOC -->
 # Installation
@@ -243,8 +247,146 @@ sdcard
    |        `-- bolzano
 ```
 
-If the above structure has been succesfully created on your device, you are
+If the above structure has been successfully created on your device, you are
 ready to import the demo profiles configuration.
 
 Launch geoss2go and from the main view context menu select the **Import
 Profiles** entry.
+
+![Import Menu](images/16_demo_1.png)
+
+Once run, the demo projects should have been instantly added to your
+main view:
+
+![Demo Imported](images/17_demo_imported.png)
+
+## Demo Bolzano
+
+Let's have a look at the **demo bolzano** profile. It is actived already.
+
+In the basemaps tab we find several layers coming from online mapping
+services:
+
+![Demo Basemaps](images/18_demo_basemaps.png)
+
+In the spatialite databases tab one database is present:
+
+![Demo Spatialite](images/19_demo_spatialite.png)
+
+The profile has also been personalized with a specific set of forms for
+the survey:
+
+![Demo Forms](images/20_demo_forms.png)
+
+From the info available we know that there will be 3 different forms
+available in this profile:
+
+* Generalita' evento
+* Scheda danni
+* Colata detritica
+
+No project file has been defined in the **PROJECT** tab, which means that
+with this profile, we can use any project we want and also create new projects.
+
+### Demo Bolzano in Geopaparazzi
+
+So what happens once we launch geopaparazzi? Well, apparently nothing:
+
+![Demo BZ geopaparazzi](images/21_demo_gp1.png)
+
+But the devil is in the details and as we recall, the profile defined
+3 things:
+
+* basemaps
+* spatialite database
+* forms
+
+So let's have a look at the available tile sources. They are available
+through the first icon in the actionbar:
+
+![Tiles Button](images/22_tiles_button.png)
+
+As one can see in the image below, the only available data sources
+are the ones defined in the profile.
+
+![Tiles](images/23_tiles.png)
+
+Usually Geopaparazzi has an **add datasource button** in this view. But when a profile is active, only those datasets can be used. No other dataset can be added or removed.
+
+Well, once I select for example the source **OI.ORTHOIMAGECOVERAGE.2011**
+and go to the mapview, I will be presented with the following nice map:
+
+![Ortophoto](images/24_orthobz.jpg)
+
+In background the aerial imagery is visible, which was expected. But what
+are those overlays?
+
+Obviously the spatialite database! To have a look at it, we can access the
+context menu button and then select **Spatialite data list** from the
+menu.
+
+Again we will be presented with a blue view, where the blue reminds the user
+about the fact that a certain profile is being applied.
+
+The spatialite view shows one database with 4 tables, which are the ones
+visible in the map.
+
+![Spatialite](images/25_spatialites.png)
+
+As for the basemaps, also here it is not possible to add or remove tables and
+databases.
+
+Last but not least, also the forms have been personalized by the active
+profile.
+
+If we try to add a new form based note from the mapview using the
+add note button:
+
+![Add Note](images/26_addnote.png)
+
+The add note view will also appear personalized with blue background. And the
+available froms will be the ones defined in the profile:
+
+![Notes](images/27_notes.png)
+
+If we open a form, the usual form layout will be presented:
+
+![Form](images/28_form.png)
+
+## Demo Vienna
+
+Let's have a look at the demo of Vienna dataset. To do so you need to open
+geoss2go again and activate the right profile.
+
+By now you should be able to do that and the result should look like:
+
+![Vienna Active](images/29_vienna_active.png)
+
+Have a look at what is inside this profile. You might note, beyond other
+things that **no form** has been defined, but a **project has been** added.
+
+Let's have a look what that means inside Geopaparazzi.
+
+### Demo Bolzano in Geopaparazzi
+
+Since the demo vienna profile had defined a fix project, Geopaparazzi
+needs to tell that the user once it opens. It does so by placing
+in background the color of the profile:
+
+![Vienna Geopaparazzi](images/30_demo_gp2.png)
+
+Exactly the same as for the Bolzano demo, the basemaps view only
+presents the sources defined in the profile:
+
+![Vienna Tiles](images/31_tiles.png)
+
+And if we select the ortophoto, we will see the following in the map view:
+
+![Vienna Orto](images/32_vienna_orto.jpg)
+
+Again, as for the Bolzano demo, a whole pile of vectorlayers are available
+from the profile definition. Since the Vienna demo has been though of as
+a sightseeing profile, data as museums, bikeways, campings and even the
+famous Xmas markets are available.
+
+![Vienna Spatialite](images/33_spatialites.png)
