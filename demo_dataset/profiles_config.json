@@ -1,0 +1,61 @@
+{
+  "profiles": [
+    {
+      "name": "demo bolzano",
+      "description": "demo data for a professional survey in the province of Bolzano",
+      "creationdate": "2016-04-13 10:24:13",
+      "color": "#0288D1",
+      "active": true,
+      "tagsPath": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/bolzano_field_survey.json",
+      "sdcardPath": "\/storage\/emulated\/0",
+      "basemaps": [
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/EL.DTM-DSM-2P5M.HILLSHADE.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/OI.ORTHOIMAGECOVERAGE.2011.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/T2_00.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/T2_06.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/WMTS_OF2011_APB-PAB.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/meteo.mapurl"
+        }
+      ],
+      "spatialitedbs": [
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/bolzano\/wfs_bz_db.sqlite"
+        }
+      ]
+    },
+    {
+      "name": "demo vienna",
+      "description": "Profile for sightseeing in Vienna",
+      "creationdate": "2016-04-13 10:55:24",
+      "color": "#AFB42B",
+      "active": false,
+      "tagsPath": "",
+      "projectPath": "\/storage\/emulated\/0\/geoss2go_demo\/vienna\/geopaparazzi_trip_vienna.gpap",
+      "sdcardPath": "\/storage\/emulated\/0",
+      "basemaps": [
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/vienna\/orthofoto_vienna.mapurl"
+        },
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/vienna\/mapnik.mapurl"
+        }
+      ],
+      "spatialitedbs": [
+        {
+          "path": "\/storage\/emulated\/0\/geoss2go_demo\/vienna\/wfs_vienna_db_3857.sqlite"
+        }
+      ]
+    }
+  ]
+}
