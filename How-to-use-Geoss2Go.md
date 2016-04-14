@@ -19,6 +19,7 @@
 		- [Demo Bolzano in Geopaparazzi](#demo-bolzano-in-geopaparazzi)
 	- [Demo Vienna](#demo-vienna)
 		- [Demo Vienna in Geopaparazzi](#demo-vienna-in-geopaparazzi)
+- [Conclusions](#conclusions)
 
 <!-- /TOC -->
 # Installation
@@ -390,3 +391,17 @@ a sightseeing profile, data as museums, bikeways, campings and even the
 famous Xmas markets are available.
 
 ![Vienna Spatialite](images/33_spatialites.png)
+
+# Conclusions
+
+Geoss2Go can be an extremely powerful tool for professionals to **better
+organize** their work. But it can also be used to plan vacations (I do it),
+to keep data organized in categories, by nation, by project, by whatever
+necessary.
+
+Together with Geopaparazzi it gives the possibility to **standardize
+the layout of surveys for teams** in a simple and effective way. **Installing
+datasets and survey forms** has never been that simple (remember the
+demo profiles import?).
+
+We hope you will enjoy this app as much as we are already...
